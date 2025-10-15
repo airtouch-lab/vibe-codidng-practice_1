@@ -1,0 +1,221 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Section */
+.header {
+    text-align: center;
+    padding: 80px 0 60px 0;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.main-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 30px;
+    color: #FFFFFF;
+}
+
+.description {
+    font-size: 1.25rem;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.learn-more-link {
+    color: #FF9900;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.learn-more-link:hover {
+    color: #FFB84D;
+}
+
+/* Grid Section */
+.grid-section {
+    padding: 40px 0 80px 0;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.grid-item {
+    aspect-ratio: 1;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.grid-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-align: center;
+    z-index: 2;
+    position: relative;
+}
+
+/* Color blocks */
+.websites {
+    background: linear-gradient(135deg, #228B22, #32CD32);
+}
+
+.editorials {
+    background: linear-gradient(135deg, #007BFF, #0056B3);
+}
+
+.portfolios {
+    background: linear-gradient(135deg, #FFA500, #FFD700);
+}
+
+.presentations {
+    background: linear-gradient(135deg, #FF4500, #FF6347);
+}
+
+/* Hover effects for each block */
+.websites:hover {
+    background: linear-gradient(135deg, #32CD32, #228B22);
+}
+
+.editorials:hover {
+    background: linear-gradient(135deg, #0056B3, #007BFF);
+}
+
+.portfolios:hover {
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+}
+
+.presentations:hover {
+    background: linear-gradient(135deg, #FF6347, #FF4500);
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .header {
+        padding: 40px 0 40px 0;
+    }
+    
+    .main-title {
+        font-size: 2.2rem;
+        margin-bottom: 20px;
+    }
+    
+    .description {
+        font-size: 1.1rem;
+        margin-bottom: 15px;
+    }
+    
+    .learn-more-link {
+        font-size: 1rem;
+    }
+    
+    .grid-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        max-width: 300px;
+    }
+    
+    .grid-item {
+        aspect-ratio: 2.5;
+        border-radius: 8px;
+    }
+    
+    .grid-text {
+        font-size: 1.3rem;
+    }
+    
+    .grid-section {
+        padding: 30px 0 50px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 1.8rem;
+    }
+    
+    .description {
+        font-size: 1rem;
+    }
+    
+    .grid-text {
+        font-size: 1.2rem;
+    }
+    
+    .header {
+        padding: 30px 0 30px 0;
+    }
+}
+
+/* Tablet landscape */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .main-title {
+        font-size: 3rem;
+    }
+    
+    .grid-container {
+        max-width: 500px;
+    }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+    .main-title {
+        font-size: 4rem;
+    }
+    
+    .grid-container {
+        max-width: 700px;
+        gap: 25px;
+    }
+    
+    .grid-item {
+        border-radius: 15px;
+    }
+    
+    .grid-text {
+        font-size: 1.7rem;
+    }
+}
